@@ -1,0 +1,9 @@
+opencv-python==4.8.1.78
+mediapipe==0.10.21
+pyautogui==0.9.54
+numpy==1.26.4
+pycaw==20230407
+comtypes==1.2.0
+screen-brightness-control==0.22.2
+pyobjc-core==9.2
+pyobjc==9.2
